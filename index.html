@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101525" />
+    <meta name="description" content="Mainkan Batu, Gunting, Kertas melawan komputer." />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hero">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> QUICK MATCH</div>
+        <h1>Rock <span>Paper</span> Scissors</h1>
+        <p class="intro">Pilih langkahmu dan tantang komputer. Batu mengalahkan gunting, gunting mengalahkan kertas, kertas mengalahkan batu.</p>
+      </header>
+
+      <section class="scoreboard" aria-label="Papan skor">
+        <div class="score-card player-score-card">
+          <div class="score-label"><span class="score-dot player-dot" aria-hidden="true"></span> KAMU</div>
+          <p class="score" id="player-score" aria-label="Skor kamu">0</p>
+        </div>
+        <div class="versus" aria-hidden="true">VS</div>
+        <div class="score-card computer-score-card">
+          <div class="score-label"><span class="score-dot computer-dot" aria-hidden="true"></span> KOMPUTER</div>
+          <p class="score" id="computer-score" aria-label="Skor komputer">0</p>
+        </div>
+      </section>
+
+      <section class="match-card" aria-label="Pertandingan">
+        <div class="match-heading">
+          <div>
+            <p class="section-kicker">RONDE SAAT INI</p>
+            <h2>Siap bermain?</h2>
+          </div>
+          <span class="round-pill" id="round-label">RONDE 1</span>
+        </div>
+
+        <div class="choices-display">
+          <div class="choice-side">
+            <span class="choice-caption">PILIHANMU</span>
+            <div class="choice-token" id="player-choice" aria-label="Pilihanmu">?</div>
+            <span class="choice-name" id="player-choice-name">Belum memilih</span>
+          </div>
+          <div class="match-divider" aria-hidden="true"><span></span>VS<span></span></div>
+          <div class="choice-side">
+            <span class="choice-caption">KOMPUTER</span>
+            <div class="choice-token" id="computer-choice" aria-label="Pilihan komputer">?</div>
+            <span class="choice-name" id="computer-choice-name">Menunggu...</span>
+          </div>
+        </div>
+
+        <div class="result-banner" id="result-banner" role="status" aria-live="polite" aria-atomic="true">
+          <span class="result-mark" id="result-mark" aria-hidden="true">✦</span>
+          <div>
+            <p class="result-title" id="result-title">Make your move!</p>
+            <p class="result-detail" id="result-detail">Pilih salah satu untuk memulai ronde.</p>
+          </div>
+        </div>
+
+        <div class="play-area">
+          <p class="section-kicker">PILIH LANGKAHMU</p>
+          <div class="move-buttons" role="group" aria-label="Pilih Batu, Kertas, atau Gunting">
+            <button class="move-button" type="button" data-choice="rock" aria-label="Pilih Batu">
+              <span class="move-emoji" aria-hidden="true">✊</span>
+              <span class="move-name">Rock</span>
+              <span class="move-translation">Batu</span>
+            </button>
+            <button class="move-button" type="button" data-choice="paper" aria-label="Pilih Kertas">
+              <span class="move-emoji" aria-hidden="true">✋</span>
+              <span class="move-name">Paper</span>
+              <span class="move-translation">Kertas</span>
+            </button>
+            <button class="move-button" type="button" data-choice="scissors" aria-label="Pilih Gunting">
+              <span class="move-emoji" aria-hidden="true">✌️</span>
+              <span class="move-name">Scissors</span>
+              <span class="move-translation">Gunting</span>
+            </button>
+          </div>
+          <button class="reset-button" id="reset-button" type="button">
+            <span aria-hidden="true">↺</span> Reset Game
+          </button>
+        </div>
+      </section>
+      <footer>Best of luck. Have fun! <span aria-hidden="true">✦</span></footer>
+    </main>
+  </body>
+</html>
